@@ -3,55 +3,108 @@
 
 > Exploring AI agents, creative automation, and pixel art game development.
 
-English | 한국어
+[English](#about-the-project) | [한국어](#한국어-소개)
 
 ## About the Project
 
-AI Pixel Game Lab is a beginner-friendly development project exploring how AI agents and automation can help independent game creators build pixel art games.
+AI Pixel Game Lab is a beginner-friendly project exploring AI-assisted game development and creative automation.
 
-This project is inspired by my personal experience using AI tools for video editing and developing pixel art games, including roguelike and choice-driven story games.
+It is inspired by my personal experience using AI tools for video editing and developing pixel art roguelike and choice-driven story games.
 
-My goal is to develop practical tools, document experiments, and share accessible learning resources for creators with limited programming experience.
+The goal is to build practical browser-based tools and learning resources for independent creators with limited programming experience.
 
 ## Project Status
 
-**Early development — Planning and experimentation**
+Early development — v0.2 prototype.
 
-The features described below are planned. Working implementations and verified results will be published as development progresses.
+Two browser-based tools have been implemented.
 
-## Project Goals
+Direct AI model integration remains a future goal.
 
-- Explore AI-assisted game development.
-- Build practical AI agent prototypes.
-- Automate repetitive creative workflows.
-- Experiment with roguelike game mechanics.
-- Develop branching narratives and interactive stories.
-- Share beginner-friendly documentation in English and Korean.
-- Document experiments, limitations, and lessons learned.
+## Live Demo
+
+- [Project Website](https://hekatemoon.github.io/ai-pixel-game-lab/)
+- [Story Prompt Builder v0.1](https://hekatemoon.github.io/ai-pixel-game-lab/story-prompt-builder.html)
+
+The v0.2 editor is included in this development branch and will be available on GitHub Pages after merging and successful deployment.
+
+## Available Tools
+
+### Story Prompt Builder v0.1
+
+A browser-based tool for generating structured AI prompts for game narratives.
+
+- Worldbuilding
+- Character settings
+- Scene descriptions
+- Narrative tone
+- Structured prompt generation
+
+[Source file](story-prompt-builder.html)
+
+### Story Branch Editor v0.2
+
+A tool for organizing branching narratives and player choices.
+
+- Create and edit story scenes
+- Add and remove player choices
+- Define choice outcomes
+- Connect choices to destination scenes
+- Validate missing connections
+- Detect unreachable scenes
+- Export JSON-based prompts for AI review
+
+[Source file](story-branch-editor.html)
+
+## Getting Started
+
+1. Download either HTML file from this repository.
+2. Open the file in a web browser.
+3. Enter your game or story settings.
+4. Generate a prompt or organize story branches.
+5. Copy the generated prompt into ChatGPT or another AI assistant.
+
+No installation, paid API, or API key is required.
+
+## Testing
+
+The maintainer has manually tested:
+
+- Example story loading
+- Valid scene connections
+- Detection of deleted destination scenes
+- AI prompt generation and copying
+- Manual prompt submission to ChatGPT
+
+Further device compatibility testing is planned.
 
 ## Development Roadmap
 
-| Module | Purpose | Status |
-| --- | --- | --- |
-| Project documentation | Define the project scope | In progress |
-| AI Story Agent | Generate branching stories and dialogue | Planned |
-| AI Roguelike Agent | Design items, enemies, and random events | Planned |
-| Pixel Art Assistant | Support game asset creation | Planned |
-| Workflow Automation | Reduce repetitive development tasks | Planned |
-| Developer Journal | Document experiments and lessons | Planned |
+| Feature | Status |
+| --- | --- |
+| Project documentation | Available |
+| Story Prompt Builder v0.1 | Released |
+| Story Branch Editor v0.2 | Implemented and manually tested |
+| Roguelike Content Generator | Planned |
+| JSON file export and import | Planned |
+| Local autosave | Planned |
+| Integrated development dashboard | Planned |
+| Direct AI agent integration | Future research |
 
-## Planned Repository Structure
+## Repository Structure
 
     ai-pixel-game-lab/
     ├── README.md
-    ├── agents/
-    ├── tools/
-    ├── prompts/
-    ├── examples/
-    ├── docs/
-    └── devlog/
+    ├── story-prompt-builder.html
+    └── story-branch-editor.html
 
-The directory structure will evolve as working features are added.
+## Technology Stack
+
+- HTML
+- CSS
+- JavaScript
+- GitHub
+- GitHub Pages
 
 ## Target Audience
 
@@ -63,26 +116,28 @@ The directory structure will evolve as working features are added.
 
 ## AI-Assisted Development
 
-I currently use ChatGPT to support my learning, creative experiments, and game development.
+The project uses ChatGPT for development assistance, code generation, documentation, and learning.
 
-I plan to explore additional AI models, including Claude, for code review, agent development, debugging, documentation, and workflow improvement.
+The maintainer manages the repository, performs manual tests, and makes project decisions.
 
-AI-generated outputs will be reviewed and tested before being presented as working solutions.
+Future experiments may explore Claude for code review, debugging, narrative analysis, and AI agent development.
+
+## Current Limitations
+
+- No direct AI API integration
+- No automatic story generation inside the tools
+- No automatic saving of story data
+- No JSON file import or download yet
+- Further mobile compatibility testing is needed
 
 ## Development Principles
 
 - Prioritize useful and reproducible experiments.
 - Be transparent about AI assistance.
-- Clearly distinguish planned and implemented features.
+- Distinguish implemented features from planned features.
 - Respect copyright and software licenses.
+- Document limitations and actual testing results.
 - Never fabricate project metrics or contributions.
-- Keep learning resources accessible to beginners.
-
-## Getting Started
-
-This repository is currently in its early development stage.
-
-Installation instructions and runnable examples will be added when the first prototype is ready.
 
 ---
 
@@ -90,33 +145,52 @@ Installation instructions and runnable examples will be added when the first pro
 
 ## 프로젝트 소개
 
-AI Pixel Game Lab은 AI 에이전트와 자동화 기술을 활용하여 도트아트 게임 제작 과정을 개선하는 개인 개발 프로젝트입니다.
+AI Pixel Game Lab은 AI 에이전트와 자동화를 활용하여 도트아트 게임 제작 과정을 개선하는 개인 개발 프로젝트입니다.
 
-AI 영상 편집 경험과 현재 제작 중인 도트아트 기반 로그라이크 게임 및 선택형 스토리 게임에서 출발했습니다.
+AI 영상 편집 경험과 로그라이크 게임 및 선택형 스토리 게임 제작 경험을 바탕으로 시작했습니다.
 
-코딩 경험이 적은 창작자도 AI를 활용하여 게임을 개발할 수 있도록 실용적인 도구와 학습 자료를 만드는 것이 목표입니다.
+코딩 초보자와 독립 게임 개발자가 활용할 수 있는 실용적인 도구를 만드는 것이 목표입니다.
 
-## 주요 개발 목표
+## 현재 구현된 기능
 
-- AI 기반 게임 개발 도구 제작 
-- 선택형 스토리 및 대사 생성
-- 로그라이크 게임 콘텐츠 생성
-- 도트아트 리소스 제작 지원
-- 반복적인 개발 작업 자동화
-- 한국어 및 영어 개발 가이드 작성
-- 실제 개발 과정과 시행착오 기록
+### v0.1 스토리 프롬프트 생성기
 
-## 현재 진행 상황
+- 세계관 및 등장인물 설정
+- 장면과 분위기 설정
+- AI 스토리 제작용 프롬프트 생성
 
-현재 프로젝트 초기 기획 및 실험 단계입니다.
+### v0.2 스토리 분기 편집기
 
-실제로 구현하고 테스트한 기능을 순차적으로 공개할 예정입니다.
+- 스토리 장면 추가 및 수정
+- 플레이어 선택지 관리
+- 선택 결과 및 다음 장면 연결
+- 잘못된 연결 검사
+- 도달할 수 없는 장면 확인
+- JSON 기반 AI 검토용 프롬프트 생성
 
-## 개발 원칙
+## 사용 방법
 
-완성된 결과물뿐만 아니라 개발 과정과 실패 사례, 개선 방법도 기록합니다.
+1. HTML 파일을 다운로드합니다.
+2. 브라우저에서 파일을 실행합니다.
+3. 게임 설정이나 스토리 장면을 입력합니다.
+4. 프롬프트를 생성하거나 스토리 연결을 검사합니다.
+5. 생성된 프롬프트를 AI 도구에 직접 입력합니다.
 
-AI가 생성한 코드와 콘텐츠는 검토 및 테스트를 거치며, 실제로 확인하지 않은 성과나 통계는 공개하지 않습니다.
+별도의 프로그램 설치나 유료 API가 필요하지 않습니다.
+
+## 향후 개발 계획
+
+- 로그라이크 콘텐츠 생성기
+- JSON 파일 저장 및 불러오기
+- 자동 저장 기능
+- 통합 게임 개발 대시보드
+- 실제 AI 에이전트 연동
+
+## AI 활용 및 개발 기록
+
+ChatGPT의 도움을 받아 코드와 문서를 작성하고, 직접 GitHub 저장소 관리 및 실행 테스트를 진행하고 있습니다.
+
+향후 Claude를 활용한 코드 검토, 오류 분석, AI 에이전트 개발도 탐구할 계획입니다.
 
 ---
 
@@ -131,4 +205,4 @@ A license has not yet been selected.
 
 ## Project Vision
 
-Make AI-assisted game development more accessible to independent creators and beginners through practical tools, transparent experiments, and shared knowledge.
+Make AI-assisted game development more accessible through practical tools, transparent experiments, and shared knowledge.
