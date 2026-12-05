@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story Prompt Builder</title>
+<style>
+  * { box-sizing: border-box; }
+  body { max-width: 680px; margin: 32px auto; padding: 16px;
+    background: #171724; color: #f1effa; font: 16px/1.6 system-ui; }
+  label { display: block; margin-top: 16px; }
+  input, select, textarea, button { width: 100%; padding: 12px;
+    border: 1px solid #77778f; border-radius: 6px; font: inherit; }
+  input, select, textarea { background: #242436; color: #fff; }
+  button { margin-top: 20px; background: #c4b5fd; color: #171724;
+    font-weight: bold; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Story Prompt Builder</h1>
+<p>게임 설정을 입력하고 AI에게 전달할 스토리 프롬프트를 만드세요.</p>
+<form id="storyForm">
+  <label for="world">세계관 / World</label>
+  <input id="world" required placeholder="예: 달빛이 사라진 왕국">
+  <label for="hero">주인공 / Character</label>
+  <input id="hero" required placeholder="예: 기억을 잃은 기사">
+  <label for="scene">현재 상황 / Situation</label>
+  <textarea id="scene" rows="3" required placeholder="예: 폐허에서 수상한 문을 발견한다"></textarea>
+  <label for="tone">분위기 / Tone</label>
+  <select id="tone">
+    <option>다크 판타지</option>
+    <option>미스터리</option>
+    <option>모험</option>
+    <option>따뜻한 감성</option>
+  </select>
+  <button type="submit">프롬프트 생성 / Generate</button>
+</form>
+<label for="output">생성 결과 / Generated Prompt</label>
+<textarea id="output" rows="14" readonly></textarea>
+<p>결과를 복사해 ChatGPT 또는 Claude에 붙여 넣으세요.</p>
+<script>
+  const get = id => document.getElementById(id);
+  get('storyForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const world = get('world').value.trim();
+    const hero = get('hero').value.trim();
+    const scene = get('scene').value.trim();
+    if (!world || !hero || !scene) {
+      get('output').value = '세계관, 주인공, 상황을 모두 입력하세요.';
+      return;
+    }
+    get('output').value = `당신은 도트아트 게임의 내러티브 디자이너입니다.
+세계관: ${world}
+주인공: ${hero}
+현재 상황: ${scene}
+분위기: ${get('tone').value}
+
+다음 형식으로 한국어 스토리를 작성하세요.
+1. 짧은 장면 설명과 NPC 대사
+2. 플레이어가 고를 수 있는 서로 다른 선택지 3개
+3. 각 선택의 결과, 위험 요소, 보상
+4. 각 선택이 이어지는 다음 장면의 ID
+5. 설정 모순이나 막다른 분기가 없는지 검토
+
+정해지지 않은 설정은 제안으로 표시하고 기존 설정과 구분하세요.`;
+  });
+</script>
+</body>
+</html>
